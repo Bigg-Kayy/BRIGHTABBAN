@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CluckFresh Poultry Farm</title>
+  <meta name="description" content="Premium free-range poultry farm - Broilers, Layers, Breeders, Chicks, Fresh Eggs & Meat">
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <script>
+    
+    function showPage(pageId) {
+
+      document.querySelectorAll('.page').forEach(function(page) {
+        page.classList.remove('active');
+      });
+      
+      document.getElementById(pageId).classList.add('active');
+      
+
+      document.querySelectorAll('.topnav a').forEach(function(link) {
+        link.classList.remove('active');
+      });
+      document.querySelector(`.topnav a[href="#${pageId}"]`).classList.add('active');
+      
+      window.scrollTo(0, 0);
+    }
+
+    function myFunction() {
+      var x = document.getElementById("myTopnav");
+      if (x.className === "topnav") {
+        x.className += " responsive";
+      } else {
+        x.className = "topnav";
+      }
+    }
+  </script>
+
+
+  
+  <div class="topnav" id="myTopnav">
+    <a href="javascript:void(0);" class="logo">CluckFresh</a>
+    <a href="#home" class="active" onclick="showPage('home')">Home</a>
+    <a href="#about" onclick="showPage('about')">About</a>
+    <a href="#poultry" onclick="showPage('poultry')">Poultry</a>
+    <a href="#gallery" onclick="showPage('gallery')">Gallery</a>
+    <a href="#contact" onclick="showPage('contact')">Contact</a>
+    <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+  </div>
+
+  
+  <section id="home" class="page active">
+    <div class="hero">
+      <div class="container hero-container">
+        <h1>CluckFresh Poultry Farm</h1>
+        <p>Fresh Eggs • Premium Meat • Happy Chickens Since 2000</p>
+
+        <a href="#gallery" onclick="showPage('gallery')" class="gallery-btn">
+            Gallery
+        </a>
+      </div>
+    </div>
+   
+    
+
+  </section>
+
+
+  
+  <section id="about" class="page">
+    <div class="container" style="padding: 60px 20px; text-align:center;">
+      <h1>About CluckFresh Farms</h1>
+      <p style="font-size:18px; max-width:800px; margin:30px auto;">Family-owned free-range poultry farm delivering the freshest eggs and healthiest chickens across the region.</p>
+
+      <h2 style="margin:40px 0;">Our Journey</h2>
+      <ol style="display:inline-block; text-align:left; font-size:18px; max-width:600px;">
+        <li>2000 - Started with 50 hens in our backyard</li>
+        <li>2008 - Moved to 40-acre free-range farm</li>
+        <li>2015 - Went fully organic & antibiotic-free</li>
+        <li>2025 - Serving over 5,000 happy customers</li>
+      </ol>
+
+      <h2 style="margin:40px 0;">Poultry Types Comparison</h2>
+      <table>
+        <tr><th>Type</th><th>Growth Period</th><th>Purpose</th><th>Eggs/Year</th><th>Availability</th></tr>
+        <tr><td>Broilers</td><td>6-8 weeks</td><td>Meat</td><td>Low</td><td>All year</td></tr>
+        <tr><td>Layers</td><td>20 weeks+</td><td>Eggs</td><td>280-320</td><td>All year</td></tr>
+        <tr><td>Breeders</td><td>24 weeks+</td><td>Hatching</td><td>180-220</td><td>Seasonal</td></tr>
+        <tr><td>Chicks</td><td>Day-old</td><td>Start your flock</td><td>N/A</td><td>Weekly</td></tr>
+      </table>
+    </div>
+  </section>
+
+  
+  <section id="poultry" class="page">
+    <div class="container" style="padding: 60px 20px;">
+      <h1 style="text-align:center; font-size:3.5rem; margin-bottom:50px;">Our Poultry</h1>
+      <div class="cards-grid">
+        <div class="card">
+            <h3>Broilers</h3>
+         <img src="C:\Users\DELL\OneDrive\Documents\level 200.1st\web\poultry web\broilers.jpg" alt="Broilers">
+          <p>Fast-growing, tender meat chickens raised on open pastures with natural feed. Ready in just 7-8 weeks. Perfect for Sunday roast.</p>
+        </div>
+        <div class="card">
+             <h3>Layers</h3>
+          <img src="C:\Users\DELL\Downloads\6af7276e-f417-44db-9ce2-3aad4cdaea32.jpg" alt="Layers">
+          <p>Champion egg producers laying up to 320 rich, golden-yolk eggs per year. Happy hens = better eggs.</p>
+        </div>
+        <div class="card">
+          <h3>Breeders</h3>
+          <img src="C:\Users\DELL\OneDrive\Documents\level 200.1st\web\poultry web\4d335eb7-f067-4f3e-a947-e948e899fa92.jpg" alt="Breeders">
+            <p>Premium breeding pairs and trios. Heritage and hybrid breeds with excellent fertility rates for serious farmers.</p>
+         </div>
+        <div class="card">
+          <h3>Chicks</h3>
+         <img src="C:\Users\DELL\OneDrive\Documents\level 200.1st\web\poultry web\e8911013-0f23-4aa2-a2a6-875d8ef4f771.jpg" alt="Chicks">
+            <p>Day-old vaccinated chicks from the healthiest bloodlines. Start your own backyard flock with confidence.</p>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="gallery" class="page">
+    <div class="container" style="padding: 60px 20px;">
+      <h1 style="text-align:center; font-size:3.5rem; margin-bottom:50px;">Farm Gallery</h1>
+      <div class="gallery">
+        <img src="C:\Users\DELL\Downloads\0e4487b4-d149-4b8e-ada0-d98f8a83967e.jpg" alt="Free-range chickens">
+        <img src="C:\Users\DELL\OneDrive\Documents\level 200.1st\web\poultry web\08f92873-5a61-408f-9a46-1e85450796b5.jpg" alt="Fresh eggs">
+        <img src="C:\Users\DELL\OneDrive\Documents\level 200.1st\web\poultry web\e8911013-0f23-4aa2-a2a6-875d8ef4f771.jpg" alt="Happy flock">
+        <img src="C:\Users\DELL\Downloads\Rooster.jpg" alt="Sunrise on farm">
+        <img src="https://images.pexels.com/photos/235605/pexels-photo-235605.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Rooster">
+        <img src="C:\Users\DELL\OneDrive\Documents\level 200.1st\web\poultry web\f1f0438b-7707-42f3-a596-96b4e38f6c73.jpg" alt="Layers">
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contact" class="page">
+    <div class="container" style="padding: 60px 20px;">
+      <h1 style="text-align:center; font-size:3.5rem; margin-bottom:50px;">Get In Touch</h1>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="tel" placeholder="Phone Number">
+        <textarea rows="6" placeholder="Your Message (e.g. interested in broilers, layers, etc.)" required></textarea>
+        <div style="text-align:center;"><button type="submit">Send Message</button></div>
+      </form>
+      <div style="text-align:center; margin-top:40px; font-size:18px;">
+        <p>phone: +233 5555555555</p>
+        <p>email: info@cluckfreshfarms.com</p>
+        <p>location: Abeka-Junction</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 CluckFresh Poultry Farm • Ethical Farming • Fresh Daily • Family Owned</p>
+  </footer>
+
+  
+  <script>
+    function myFunction() {
+      var x = document.getElementById("myTopnav");
+      if (x.className === "topnav") {
+        x.className += " responsive";
+      } else {
+        x.className = "topnav";
+      }
+    }
+
+    function showPage(pageId) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(pageId).classList.add('active');
+      document.querySelectorAll('.topnav a').forEach(a => a.classList.remove('active'));
+      document.querySelector(.topnav a[href="#${pageId}"]).classList.add('active');
+      window.scrollTo(0,0);
+    }
+  </script>
+</body>
+</html>
